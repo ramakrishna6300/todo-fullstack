@@ -1,0 +1,8 @@
+/target
+/.mvn
+*.class
+node_modules/
+build/
+.idea
+.vscode
+.DS_Store

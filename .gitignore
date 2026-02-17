@@ -1,0 +1,15 @@
+# Java
+**/target
+*.class
+
+# Node / React
+**/node_modules
+**/build
+
+# Archives
+*.zip
+
+# IDE / OS
+.vscode
+.idea
+.DS_Store
